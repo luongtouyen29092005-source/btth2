@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AppA/AppA.csproj" />
+  <Project Path="btth2/btth2.csproj" />
+</Solution>
